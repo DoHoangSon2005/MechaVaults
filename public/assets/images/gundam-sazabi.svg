@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#f5f6f8"/>
+      <stop offset="100%" stop-color="#dfe3ea"/>
+    </radialGradient>
+    <linearGradient id="crimson" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="60%" stop-color="#9f1239"/>
+      <stop offset="100%" stop-color="#6b0f2a"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="705" rx="210" ry="26" fill="#0f172a" opacity="0.14"/>
+  <!-- Funnel backpack -->
+  <path d="M235 210 L170 155 L205 335 L270 305 Z" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <path d="M565 210 L630 155 L595 335 L530 305 Z" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <rect x="190" y="185" width="18" height="58" rx="4" fill="#1e293b"/>
+  <rect x="215" y="175" width="18" height="62" rx="4" fill="#1e293b"/>
+  <rect x="592" y="185" width="18" height="58" rx="4" fill="#1e293b"/>
+  <rect x="567" y="175" width="18" height="62" rx="4" fill="#1e293b"/>
+  <!-- Legs -->
+  <path d="M320 460 L270 675 L345 685 L378 480 Z" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <path d="M480 460 L530 675 L455 685 L422 480 Z" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <path d="M250 675 L348 675 L355 702 L238 702 Z" fill="url(#dark)"/>
+  <path d="M452 675 L550 675 L562 702 L445 702 Z" fill="url(#dark)"/>
+  <!-- Waist & Skirt armor -->
+  <polygon points="300,415 500,415 535,495 435,515 400,480 365,515 265,495" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <polygon points="375,415 425,415 415,495 385,495" fill="url(#dark)"/>
+  <rect x="387" y="432" width="26" height="16" rx="3" fill="url(#gold)"/>
+  <!-- Torso -->
+  <polygon points="315,255 485,255 462,415 338,415" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <polygon points="355,275 445,275 430,360 370,360" fill="url(#dark)"/>
+  <polygon points="385,300 415,300 400,335" fill="url(#gold)"/>
+  <circle cx="400" cy="382" r="14" fill="#fde047" stroke="#713f12" stroke-width="3"/>
+  <!-- Massive Shoulders -->
+  <path d="M210 245 L318 220 L315 330 L215 340 Z" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <path d="M590 245 L482 220 L485 330 L585 340 Z" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <rect x="225" y="295" width="75" height="14" fill="url(#gold)"/>
+  <rect x="500" y="295" width="75" height="14" fill="url(#gold)"/>
+  <!-- Arms & Shield -->
+  <rect x="228" y="335" width="52" height="120" rx="12" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <rect x="520" y="335" width="52" height="120" rx="12" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <!-- Shield on left arm -->
+  <polygon points="150,300 240,275 255,480 185,545 140,455" fill="url(#crimson)" stroke="#4c0519" stroke-width="5"/>
+  <polygon points="182,360 218,350 202,445" fill="url(#gold)"/>
+  <!-- Beam Shot Rifle in right hand -->
+  <rect x="545" y="410" width="135" height="28" rx="6" fill="url(#dark)"/>
+  <rect x="650" y="402" width="45" height="16" rx="4" fill="#64748b"/>
+  <!-- Head with crest -->
+  <polygon points="365,175 435,175 445,250 355,250" fill="url(#crimson)" stroke="#4c0519" stroke-width="4"/>
+  <polygon points="394,108 406,108 416,182 384,182" fill="url(#gold)" stroke="#713f12" stroke-width="2"/>
+  <polygon points="372,208 428,208 420,224 380,224" fill="#0f172a"/>
+  <circle cx="400" cy="216" r="6" fill="#22d3ee"/>
+</svg>
